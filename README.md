@@ -105,13 +105,15 @@ const abdullah = {
 
 <div align="center">
 
-### 🌟 MERN Stack Projects Collection
+### 🧠 MemoryOS
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/abdull-07/MemoryOS)
-</div>
 
- 
 <br/>
+
+### 🌟 MERN Stack Projects Collection
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/abdull-07/mern-stack-projects)
+
+<br/>
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
@@ -122,12 +124,9 @@ const abdullah = {
 
 </div>
 
- 
 <br/>
 
-
-
-<!-- ## 🎯 2025 Goals & Roadmap
+<!-- ## 🎯 2027 Goals & Roadmap
 
 <div align="center">
 
